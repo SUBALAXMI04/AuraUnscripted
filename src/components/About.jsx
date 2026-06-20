@@ -9,29 +9,13 @@ export default function About() {
 
         <div className="space-y-8 text-gray-400 leading-8 text-lg">
 
-          <p>
-            Aura Unscripted is a creative media collective dedicated to
-            transforming ideas into powerful visual experiences and
-            meaningful stories. We believe that every brand, creator,
-            and initiative has a unique story worth sharing.
-          </p>
+          <p>Aura Unscripted is a creative media and content collective committed to turning ideas into impactful stories, engaging visuals, and meaningful digital experiences. We believe that every brand, business, and creator has a unique voice, and our mission is to help that voice reach the right audience with authenticity and creativity.</p>
 
-          <p>
-            Our expertise spans video editing, short-form content,
-            YouTube content creation, advertisement campaigns,
-            storytelling, script writing, content writing, social media
-            management, and creative strategy. From concept development
-            to final delivery, we help bring ideas to life with
-            creativity and purpose.
-          </p>
+          <p>Our expertise spans content creation, video editing, advertisement campaigns, social media management, branding, storytelling, script writing, content writing, and creative strategy. From ideation and planning to production and execution, we provide end-to-end creative solutions tailored to each client's vision and goals.</p>
 
-          <p>
-            Whether it's building a brand identity, creating engaging
-            digital campaigns, producing impactful advertisements, or
-            developing original stories like <span className="text-purple-400">Yaar Kolayali?</span>,
-            Aura Unscripted focuses on delivering content that inspires,
-            connects, and leaves a lasting impression.
-          </p>
+          <p>At Aura Unscripted, we focus on creating content that not only captures attention but also builds connections, strengthens brand identity, and drives engagement. Whether it's developing compelling marketing campaigns, producing high-quality digital content, or crafting memorable brand narratives, we strive to deliver work that leaves a lasting impact.</p>
+
+          <p>Driven by creativity, innovation, and purpose, Aura Unscripted serves as a trusted creative partner for individuals, startups, businesses, and organizations looking to stand out in the digital world.</p>
 
         </div>
 

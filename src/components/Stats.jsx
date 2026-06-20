@@ -13,7 +13,7 @@ export default function Stats() {
       title: "Short Form Edits",
     },
     {
-      number: "1+",
+      number: "2+",
       title: "Original Story Universe",
     },
   ];

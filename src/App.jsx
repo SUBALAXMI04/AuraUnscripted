@@ -4,7 +4,7 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Stats from "./components/Stats";
 import Services from "./components/Services";
-import Stories from "./components/Stories";
+// import Stories from "./components/Stories";
 import Works from "./components/Works";
 import Clients from "./components/Clients";
 import About from "./components/About";
@@ -38,9 +38,9 @@ function App() {
       <Reveal>
         <Works />
       </Reveal>
-      <Reveal>
+      {/* <Reveal>
         <Stories />
-      </Reveal>
+      </Reveal> */}
       <Reveal>
         <About />
       </Reveal>
